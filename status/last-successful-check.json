@@ -1,7 +1,7 @@
 {
   "week": "2026-W50",
-  "checked_at": "2026-12-07T08:26:30+00:00",
-  "dcs_build": "2.9.32.30490",
+  "checked_at": "2026-12-09T17:59:25+00:00",
+  "dcs_build": "2.9.33.31054",
   "source": "https://updates.digitalcombatsimulator.com/",
-  "source_sha256": "ad2ab9cba8230814f42ddf5b13d1a8f82652422c2ed7732fe76904e15f58f438"
+  "source_sha256": "cea70c063f2b6764268d9f667af1d928f0878677d1d2e3a4199195e04ec3af02"
 }
